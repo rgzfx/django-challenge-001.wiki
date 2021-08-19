@@ -4,7 +4,7 @@
 http://localhost:8000/api/
 
 #### Authentication: 
-Thomas uses Bearer Token for its authentication. To use in request, it's necessary include the Authentication Token in the request header, as in example below. More information about how to generate, verify and refresh a token can be found in the [Login documentation](api/login).
+Thomas uses Bearer Token for its authentication. To use in request, it's necessary include the Authentication Token in the request header, as in example below. More information about how to generate, verify and refresh a token can be found in the [Login documentation](wiki/login).
 ```commandline
 curl --location --request GET 'http://localhost:8000/api/articles/1/' \
 --header 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNTk2NjQ0MjExLCJqdGkiOiI4ZGEzMGVlYzI0OTM0YzkxYmNiZDBmYjQ3ZmI1MWM5OSIsInVzZXJfaWQiOjE4fQ.UGKrAXj4mjpVDYXPhW3vR7LFXiIpqjYvyYXKiEe19BI'
@@ -39,5 +39,5 @@ This error occurs when the code contains errors or is broken. In this case, you 
 #### Index
 
 * [Login API](wiki/login)
-* [Authors API](api/authors)
-* [Articles API](api/articles)
+* [Authors API](wiki/authors)
+* [Articles API](wiki/articles)
