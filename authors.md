@@ -82,3 +82,38 @@ curl --location --request DELETE 'http://localhost:8000/api/admin/authors/update
 # Response
 {}
 ```
+
+### [GET] List Authors
+* URL: admin/authors/
+* Permission: IsAdminUser
+* Body: null
+* Success status code: 200 OK
+* Example: 
+``` 
+# Request 
+curl --location --request GET 'http://localhost:8000/api/admin/authors/' 
+
+# Response
+{
+    "links": {
+        "next": null,
+        "previous": null
+    },
+    "page": 1,
+    "total_pages": 1,
+    "itens_per_page": 10,
+    "total_itens": 2,
+    "data": [
+        {
+            "id": 1,
+            "name": "John Ronald Reuel Tolkien",
+            "picture": "https://en.wikipedia.org/wiki/J._R._R._Tolkien#/media/File:J._R._R._Tolkien,_1940s.jpg"
+        },
+        {
+            "id": 3,
+            "name": "George Walton Lucas Jr",
+            "picture": "https://en.wikipedia.org/wiki/George_Lucas#/media/File:George_Lucas_cropped_2009.jpg"
+        }
+    ]
+}
+```
