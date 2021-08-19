@@ -1,5 +1,3 @@
-## Login 
-
 ### [POST] Login
 * URL: /login/
 * Permission: AllowAny
