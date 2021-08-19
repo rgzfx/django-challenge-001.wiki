@@ -38,6 +38,6 @@ This error occurs when the code contains errors or is broken. In this case, you 
 
 #### Index
 
-* [Login API](api/login)
+* [Login API](wiki/login)
 * [Authors API](api/authors)
 * [Articles API](api/articles)
