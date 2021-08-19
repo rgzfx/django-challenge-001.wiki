@@ -268,7 +268,7 @@ curl --location --request GET 'http://localhost:8000/api/admin/articles/'
 }
 ```
 ### [GET] Search artichles by category
-* URL: admin/articles/
+* URL: articles/?caregory=:Slug
 * Permission: AllowAny
 * Body: null
 * Success status code: 200 OK
@@ -304,14 +304,14 @@ curl --location --request GET 'http://localhost:8000/api/articles/?category=fant
 ```
 
 ### [GET] Anonymous Article Detail
-* URL: admin/articles/category/
+* URL: articles/PK/
 * Permission: AllowAny
 * Body: null
 * Success status code: 200 OK
 * Example: 
 ``` 
 # Request 
-curl --location --request GET 'http://localhost:8000/api/articles/?category=fantasy' 
+curl --location --request GET 'http://localhost:8000/api/articles/1/' 
 
 # Response
 {
@@ -329,14 +329,14 @@ curl --location --request GET 'http://localhost:8000/api/articles/?category=fant
 ```
 
 ### [GET] Authenticated Article Detail
-* URL: admin/articles/category/
+* URL: articles/category/PK/
 * Permission: AllowAny
 * Body: null
 * Success status code: 200 OK
 * Example: 
 ``` 
 # Request 
-curl --location --request GET 'http://localhost:8000/api/articles/?category=fantasy' 
+curl --location --request GET 'http://localhost:8000/api/articles/1/' 
 
 # Response
 {
