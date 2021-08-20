@@ -329,7 +329,7 @@ curl --location --request GET 'http://localhost:8000/api/articles/1/'
 ```
 
 ### [GET] Authenticated Article Detail
-* URL: articles/category/PK/
+* URL: articles/PK/
 * Permission: AllowAny
 * Body: null
 * Success status code: 200 OK
