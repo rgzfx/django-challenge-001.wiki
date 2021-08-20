@@ -144,7 +144,7 @@ curl --location --request POST 'http://localhost:8000/api/admin/articles/create/
 }
 ```
 
-### [PUT] Update Article Category
+### [PUT] Update Article
 * URL: admin/articles/update/PK/
 * Permission: IsAdminUser
 * Body:
