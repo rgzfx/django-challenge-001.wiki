@@ -1,5 +1,12 @@
 ## Challenge001 Documentation
 
+### Prod admin user to test:
+```
+username: rmd
+password: 123
+
+```
+
 #### Base URL: 
 http://localhost:8000/api/
 
